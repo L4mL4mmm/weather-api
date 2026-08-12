@@ -1,0 +1,28 @@
+# Compiled class file
+*.class
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+
+# Maven
+target/
+
+# IntelliJ IDEA workspace / local settings
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Sensitive files (Tránh lộ API Key nếu bạn tạo file properties riêng)
+# application-local.properties
